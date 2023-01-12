@@ -1,4 +1,5 @@
-# Detecting changes automatically (Diffing!)
+# 12-01-2023 (Initial notes on diffing)
+
 
 > **Pitch:**
 >
